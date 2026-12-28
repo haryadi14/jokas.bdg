@@ -1,4 +1,4 @@
-export const WHATSAPP_NUMBER = '628513727079';
+export const WHATSAPP_NUMBER = '6285137270793';
 export const DEFAULT_WA_MESSAGE =
   'Halo Admin JOKAS.BDG., saya ingin konsultasi mengenai layanan pengerjaan tugas/project.';
 

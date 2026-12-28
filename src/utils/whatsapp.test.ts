@@ -9,7 +9,7 @@ import {
 } from './whatsapp';
 import { proofs, WHATSAPP_NUMBER } from '../data/jokasData';
 
-test('buildWhatsAppUrl targets 628513727079 with encoded text', () => {
+test('buildWhatsAppUrl targets 6285137270793 with encoded text', () => {
   const url = buildWhatsAppUrl('Halo JOKAS & tim!');
   assert.equal(url.startsWith(`https://wa.me/${WHATSAPP_NUMBER}?text=`), true);
   assert.equal(url.includes(encodeURIComponent('Halo JOKAS & tim!')), true);
