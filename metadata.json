@@ -1,0 +1,6 @@
+{
+  "name": "JOKAS.BDG.",
+  "description": "Layanan akademik dan pengembangan web terpercaya untuk mahasiswa dan pelajar Bandung. Pengerjaan rapi, cepat, harga pelajar, dan revisi tersedia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
